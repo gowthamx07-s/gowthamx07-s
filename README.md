@@ -5,6 +5,7 @@ I focus on backend integration, databases, and building practical web systems.
 
 #### 🔧 What I've Built
 - **BillDrops POS & HEY BRO Storefront (`billdrops.com`)** – Connected a multi-part retail & storefront system using Supabase (tables & RLS), custom checkout webhooks, Cloudinary, and Vercel.
+- **Dropthan (`dropthan.com`)** – Contributed to backend & website integration for a B2B wholesale marketplace and dropshipping platform connecting wholesalers, exporters, and online sellers.
 - **Student-Staff Analytics Dashboard** – Relational database in Microsoft SQL Server connected to Tableau.
 - **Glass Dataset Analysis** – Data preprocessing and warehousing workflows using WEKA and SQL.
 
